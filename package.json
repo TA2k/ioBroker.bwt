@@ -31,7 +31,7 @@
     "tough-cookie": "^6.0.0"
   },
   "devDependencies": {
-    "@iobroker/testing": "^5.2.2",
+    "@iobroker/testing": "^6.3.4",
     "@types/node": "^25.0.5",
     "eslint": "^9.39.2",
     "typescript": "~5.9.3"
